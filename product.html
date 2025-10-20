@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FakeStore — Products</title>
+  <link rel="stylesheet" href="product.css" />
+</head>
+<body>
+<!-- 🌸 Header -->
+<header class="topbar">
+  <div class="left-section">
+    <h1><span style="color:#fff;">🌸My</span><span style="color:#ff8fab;">Store</span></h1>
+  </div>
+
+  <div class="right-section">
+    <!-- 🛒 Cart Button -->
+    <button id="cartBtn" class="cart-btn">
+      <i class="fas fa-shopping-cart"></i> Cart (0)
+    </button>
+
+    <!-- 🌸 Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+  <!-- 🌸 Navigation Menu -->
+  <div class="nav-menu" id="navMenu">
+    <ul>
+      <li><a href="#" data-category="home">Home</a></li>
+      <li><a href="#" data-category="men's clothing">Men</a></li>
+      <li><a href="#" data-category="women's clothing">Women</a></li>
+      <li><a href="#" data-category="jewellery">jewellery</a></li>
+      <li><a href="#" data-category="electronics">Gadgets</a></li>
+      <li><a href="#" id="contactLink">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- 🌸 Product Section -->
+    <section id="product-list"></section>
+
+    <!-- 🌸 Product Detail Popup (PDP) -->
+    <div id="pdpOverlay" class="pdp-overlay">
+      <div class="pdp-content">
+        <span class="close-btn" id="closePDP">&times;</span>
+        <img id="pdpImg" src="" alt="product image" />
+        <h2 id="pdpTitle"></h2>
+        <p id="pdpCategory"></p>
+        <h3 id="pdpPrice"></h3>
+        <p id="pdpDesc"></p>
+        <button id="addToCart" class="btn-primary">Add to Cart</button>
+      </div>
+    </div>
+
+<!-- 🛒 CART SIDEBAR -->
+<aside id="cart">
+  <span id="cart-close" class="close-btn">&times;</span>
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <div id="cart-summary"></div>
+</aside>
+
+<!-- 🌸 Toast Notification -->
+    <div id="toast">✅ Item successfully added to cart!</div>
+
+    <!-- 🌸 Contact Section -->
+    <section id="contact-section" style="display: none;">
+      <h2>📞 Contact Us</h2>
+      <p>We’d love to hear from you! Please reach out via any of the options below:</p>
+
+      <div class="contact-details">
+        <p><b>Email:</b> <a href="mailto:support@fakestore.com">support@fakestore.com</a></p>
+        <p><b>Phone:</b> +1 (800) 123-4567</p>
+        <p><b>Address:</b> 123 Market Street, New York, NY 10001</p>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="contactName" placeholder="Your Name" required />
+        <input type="email" id="contactEmail" placeholder="Your Email" required />
+        <textarea id="contactMessage" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="product.js"></script>
+</body>
+</html>
